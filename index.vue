@@ -12,7 +12,7 @@ const estado = reactive({
 const resultado = computed(() => {
     const { numero1, numero2, operacao } = estado;
     const n1 = parseFloat(numero1) || 0;
-    onst n2 = parseFloat(numero2) || 0;
+    const n2 = parseFloat(numero2) || 0;
 
     switch (operacao) {
     case 'somar':
